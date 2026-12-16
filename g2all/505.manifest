@@ -1,0 +1,18 @@
+CACHE MANIFEST
+# GD RESPAWN Golden Multi FW standalone build
+
+CACHE:
+gd-respawn.css
+gd-respawn-logo.webp
+gd-respawn-background.jpg
+gd-monogram-transparent.png
+gd-wordmark-transparent.png
+gd-wordmark-vivid.png
+red-dualshock-gd.png
+goldhen_2.4b18.14.bin
+index.html
+cache505.html
+505/exploit.js
+
+NETWORK:
+*

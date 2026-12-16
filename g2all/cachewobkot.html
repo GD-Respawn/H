@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" manifest="wobkot.manifest">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050611"><title>GD RESPAWN | Installing Offline Cache</title>
+<link rel="stylesheet" href="gd-respawn.css"></head>
+<body>
+<script>
+history.replaceState(null,null,'index.html');var histlength=history.length;history.go(-histlength);
+function DLProgress(e){var Percent=Math.round(e.loaded / e.total * 100);window.msgs.innerHTML="Installing Offline Cache: " + Percent + "%";}
+function DisplayCacheProgress(){window.msgs.innerHTML="Cache Installed Successfully ✔";setTimeout(function(){window.msgs.innerHTML="Now Close And Re-Open Your Browser ...";},1500);}
+window.applicationCache.addEventListener("progress",DLProgress,false);
+window.applicationCache.oncached=function(e){DisplayCacheProgress();};
+window.applicationCache.onupdateready=function(e){DisplayCacheProgress();};
+window.applicationCache.onerror=function(e){window.msgs.innerHTML="Error Installing Cache! - Clear and Re-Open Your Browser ...";};
+</script>
+<main class="gd-shell">
+<header class="gd-topbar"><div class="gd-brand"><span class="gd-dot"></span> GD RESPAWN <span class="gd-tag">CONSOLE SERVICE</span></div><div class="gd-platform">PLAYSTATION <b>4</b></div></header>
+<section class="gd-hero">
+<img class="gd-logo" src="gd-respawn-logo.webp" alt="GD Respawn">
+<div class="gd-eyebrow"><span></span> OFFLINE HOST INSTALLER <span></span></div>
+<h1 class="gd-title">GOLDEN <em>MULTI FW</em></h1>
+<p class="gd-subtitle">FIRMWARE 9.00 – 14.02</p>
+<div class="gd-status-card"><div class="gd-status-icon"><span></span></div><div class="gd-status-copy"><strong id="msgs">Starting Cache Installation...</strong><small>Please keep this page open until installation finishes</small></div><div class="gd-live"><i></i> INSTALLING</div></div>
+</section><footer class="gd-footer"><span>GD RESPAWN</span><span>PS4 • MULTI FIRMWARE</span><span>BACK TO GAME IN MINUTES</span></footer>
+</main>
+</body></html>
