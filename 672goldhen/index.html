@@ -6,16 +6,6 @@
 <script src="jb.js"></script>
 </head>
 <body onload="if(localStorage.cached672=='yes')setTimeout(load_goldhen, 50);">
-        <div class="ps-float" aria-hidden="true">
-    <span>△</span>
-    <span>○</span>
-    <span>×</span>
-    <span>□</span>
-    <span>△</span>
-    <span>×</span>
-    <span>○</span>
-    <span>□</span>
-</div>
 <script>
 window.applicationCache.onprogress=function(a){document.getElementById("msgs").innerHTML="Installing Offline Cache: "+(Math.round(100*(a.loaded/a.total)))+"%"};
 window.applicationCache.oncached=function(){setTimeout(function(){document.getElementById("msgs").innerHTML="Cache Installed Successfully ✔";},1500);setTimeout(function(){document.getElementById("msgs").innerHTML="Now Close And Re-Open Your Browser ..."; },3500);localStorage.cached672="yes";};
