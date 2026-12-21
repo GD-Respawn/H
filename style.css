@@ -47,7 +47,7 @@ body::after {
             transparent 65%
         );
 
-    animation: none;
+    animation: gdLighting 9s ease-in-out infinite alternate;
 }
 
 @keyframes gdLighting {
