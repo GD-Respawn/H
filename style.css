@@ -1,0 +1,346 @@
+html {
+    background-color: #080812;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+body {
+    position: relative;
+    isolation: isolate;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+
+    background-image: url('img.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 35%,
+            rgba(188, 19, 254, 0.32),
+            transparent 48%
+        ),
+        radial-gradient(
+            ellipse at 85% 65%,
+            rgba(0, 212, 255, 0.30),
+            transparent 48%
+        ),
+        linear-gradient(
+            115deg,
+            transparent 35%,
+            rgba(0, 212, 255, 0.06) 50%,
+            transparent 65%
+        );
+
+    animation: gdLighting 9s ease-in-out infinite alternate;
+}
+
+@keyframes gdLighting {
+    0% {
+        filter: hue-rotate(0deg);
+        opacity: 0.8;
+    }
+
+    16% {
+        filter: hue-rotate(60deg);
+        opacity: 1;
+    }
+
+    32% {
+        filter: hue-rotate(120deg);
+        opacity: 0.8;
+    }
+
+    48% {
+        filter: hue-rotate(180deg);
+        opacity: 1;
+    }
+
+    64% {
+        filter: hue-rotate(240deg);
+        opacity: 0.8;
+    }
+
+    80% {
+        filter: hue-rotate(300deg);
+        opacity: 1;
+    }
+
+    100% {
+        filter: hue-rotate(360deg);
+        opacity: 0.8;
+    }
+}
+
+h1 {
+    text-shadow: 0.1em 0.1em 0.2em black;
+    font-size: 25px;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+}
+
+#progress {
+    display: block;
+}
+
+#menu {
+    display: block;
+}
+
+#crypto {
+    display: none;
+}
+
+#tools {
+    display: none;
+}
+
+#lnx {
+    display: none;
+}
+
+#mods {
+    display: none;
+}
+
+
+/* ==================================
+   GD RESPAWN - CYBER GAMING BUTTONS
+================================== */
+
+.btn {
+    position: relative;
+    width: 227px;
+    height: 50px;
+    margin: 9px 5px;
+    padding: 0 12px;
+
+    background: linear-gradient(
+        110deg,
+        #101024,
+        #17143b,
+        #082b48
+    );
+
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+
+    border: 1px solid #673cff;
+    border-radius: 7px;
+
+    box-shadow:
+        0 0 8px rgba(140, 30, 255, 0.25),
+        inset 0 0 12px rgba(0, 150, 255, 0.08);
+
+    cursor: pointer;
+    transition: all 0.35s ease;
+    overflow: hidden;
+}
+
+.btn:hover {
+    background: linear-gradient(
+        110deg,
+        #381078,
+        #124b85,
+        #073e66
+    );
+
+    border-color: #00d4ff;
+
+    box-shadow:
+        0 0 12px #a020f0,
+        0 0 25px rgba(0, 212, 255, 0.5),
+        inset 0 0 15px rgba(0, 212, 255, 0.15);
+
+    transform: translateY(-3px) scale(1.025);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.btn:focus-visible {
+    outline: 2px solid #00d4ff;
+    outline-offset: 3px;
+}
+
+/* GOLDHEN MULTI */
+
+.btn-multi {
+    background: linear-gradient(
+        110deg,
+        #32105e,
+        #173c70
+    );
+
+    border: 1px solid #bc13fe;
+
+    box-shadow:
+        0 0 10px rgba(188, 19, 254, 0.3);
+}
+
+.btn-multi:hover {
+    background: linear-gradient(
+        110deg,
+        #7410aa,
+        #075a9c
+    );
+
+    border-color: #00e5ff;
+}
+
+/* DONATIONS */
+
+.btn-onln {
+    background: linear-gradient(
+        110deg,
+        #073d35,
+        #075e45
+    );
+
+    border-color: #00ff99;
+}
+
+.btn-onln:hover {
+    background: linear-gradient(
+        110deg,
+        #087e57,
+        #0875a0
+    );
+
+    border-color: #00ffcc;
+}
+
+/* TOOLBOX */
+
+.btn-toolbox {
+    background: linear-gradient(
+        110deg,
+        #42152c,
+        #701c32
+    );
+
+    border-color: #ff3366;
+}
+
+.btn-toolbox:hover {
+    background: linear-gradient(
+        110deg,
+        #a51c50,
+        #742b91
+    );
+
+    border-color: #ff6699;
+}
+
+/* =================================
+   GD RESPAWN - RGB FLOATING SYMBOLS
+================================= */
+
+.ps-float {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.ps-float span {
+    position: absolute;
+    bottom: -80px;
+    font-size: 42px;
+    font-weight: bold;
+    opacity: 0;
+    text-shadow: 0 0 15px currentColor;
+    animation: psFloating 18s linear infinite;
+}
+
+.ps-float span:nth-child(1) {
+    left: 8%;
+    color: #bc13fe;
+    animation-delay: 0s;
+}
+
+.ps-float span:nth-child(2) {
+    left: 22%;
+    color: #00d4ff;
+    animation-delay: 4s;
+}
+
+.ps-float span:nth-child(3) {
+    left: 40%;
+    color: #ff0080;
+    animation-delay: 8s;
+}
+
+.ps-float span:nth-child(4) {
+    left: 58%;
+    color: #00ff99;
+    animation-delay: 2s;
+}
+
+.ps-float span:nth-child(5) {
+    left: 72%;
+    color: #ffd000;
+    animation-delay: 6s;
+}
+
+.ps-float span:nth-child(6) {
+    left: 88%;
+    color: #bc13fe;
+    animation-delay: 10s;
+}
+
+.ps-float span:nth-child(7) {
+    left: 32%;
+    color: #00d4ff;
+    animation-delay: 12s;
+}
+
+.ps-float span:nth-child(8) {
+    left: 95%;
+    color: #ff0080;
+    animation-delay: 14s;
+}
+
+@keyframes psFloating {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    15%, 85% {
+        opacity: 0.18;
+    }
+
+    100% {
+        transform: translateY(-120vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Keep menu above floating symbols */
+body > *:not(.ps-float) {
+    position: relative;
+    z-index: 1;
+}
