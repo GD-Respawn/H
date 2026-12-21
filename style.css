@@ -47,44 +47,7 @@ body::after {
             transparent 65%
         );
 
-    animation: gdLighting 9s ease-in-out infinite alternate;
-}
-
-@keyframes gdLighting {
-    0% {
-        filter: hue-rotate(0deg);
-        opacity: 0.8;
-    }
-
-    16% {
-        filter: hue-rotate(60deg);
-        opacity: 1;
-    }
-
-    32% {
-        filter: hue-rotate(120deg);
-        opacity: 0.8;
-    }
-
-    48% {
-        filter: hue-rotate(180deg);
-        opacity: 1;
-    }
-
-    64% {
-        filter: hue-rotate(240deg);
-        opacity: 0.8;
-    }
-
-    80% {
-        filter: hue-rotate(300deg);
-        opacity: 1;
-    }
-
-    100% {
-        filter: hue-rotate(360deg);
-        opacity: 0.8;
-    }
+    animation: none;
 }
 
 h1 {
