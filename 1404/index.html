@@ -334,7 +334,7 @@ h1 {
       source:"manual",memoryProfile:"shared-8MiB",foreignDmemRelease:false}:null;
     TOP.textContent="Console model: "+(ok?LABELS[model]:"not selected")+" / FW "+(fw||"not detected");
     NOTE.textContent=model==="pro"?
-      "Pro: shared 8 MiB own buffer + payload preload. The DMEM release test is a separate optional step.":
+      "استقرار اكتر ولو جهازك لقيته تقيل استخدم الـDMEM":
       "اختار نوع جهازك الأول";
     BUTTON.disabled=!ok||fw!=="14.04";
     BUTTON.textContent=fw!=="14.04"?"FW 14.04 ONLY":(ok?"START LOADER":"SELECT MODEL");
